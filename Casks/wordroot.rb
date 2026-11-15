@@ -1,11 +1,12 @@
 cask "wordroot" do
-  version "15.0"
-  sha256 "c52c0a2107c91fbc9aefb9f81ed792eef8936741ae8352f51579825c4ae2a683"
+  version "16.0"
+  sha256 "890879518c482b0a1a89a2c2c5bc537ad7e4f67b847077cb01e4ca98d09e4636"
 
   url "https://github.com/leftrk/wordroot-releases/releases/download/v#{version}/Wordroot-#{version}.dmg"
   name "Wordroot"
   desc "English-Chinese dictionary with root/etyma analysis"
   homepage "https://github.com/leftrk/wordroot-releases"
+  depends_on arch: :arm64
 
   app "Wordroot.app"
 
