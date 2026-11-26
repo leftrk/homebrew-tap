@@ -1,6 +1,6 @@
 cask "wordroot" do
-  version "16.0"
-  sha256 "890879518c482b0a1a89a2c2c5bc537ad7e4f67b847077cb01e4ca98d09e4636"
+  version "17.0"
+  sha256 "ea89c6a04280fafcf9b9afcb09ee8407d6f7b88891b910a68ea1c5ffbe81cc77"
 
   url "https://github.com/leftrk/wordroot-releases/releases/download/v#{version}/Wordroot-#{version}.dmg"
   name "Wordroot"
