@@ -1,6 +1,9 @@
+# TypeBack 的 Homebrew Cask 定义（事实来源在本仓库）。
+# 发布时由 release.sh 替换 VERSION/SHA256 占位符后同步到 homebrew-tap，
+# 请勿直接编辑 homebrew-tap 里的副本。
 cask "typeback" do
-  version "2.0.3"
-  sha256 "082e0c85881694316f3cad14cc48c4686b8be8a1914e2f64a32555b10a721865"
+  version "3.0.0"
+  sha256 "f2b295b47eba1719afb1b5ab40aabfa1f854401565a94d05466f25d524c97485"
 
   url "https://github.com/leftrk/typeback/releases/download/v#{version}/TypeBack.dmg"
   name "TypeBack"
